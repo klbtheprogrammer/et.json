@@ -8610,7 +8610,7 @@
       "type": "Feature", 
       "properties": {
         "source": "https://simplemaps.com", 
-        "id": "ETSN", 
+        "id": "ET-SN", 
         "name": "SNNP"
       }, 
       "id": 1
@@ -9414,7 +9414,7 @@
       "type": "Feature", 
       "properties": {
         "source": "https://simplemaps.com", 
-        "id": "ETAA", 
+        "id": "ET-AA", 
         "name": "Addis Ababa"
       }, 
       "id": 2
@@ -13914,7 +13914,7 @@
       "type": "Feature", 
       "properties": {
         "source": "https://simplemaps.com", 
-        "id": "ETAF", 
+        "id": "ET-AF", 
         "name": "Afar"
       }, 
       "id": 3
@@ -26326,7 +26326,7 @@
       "type": "Feature", 
       "properties": {
         "source": "https://simplemaps.com", 
-        "id": "ETAM", 
+        "id": "ET-AM", 
         "name": "Amara"
       }, 
       "id": 4
@@ -30948,7 +30948,7 @@
       "type": "Feature", 
       "properties": {
         "source": "https://simplemaps.com", 
-        "id": "ETBE", 
+        "id": "ET-BE", 
         "name": "Benishangul Gumz"
       }, 
       "id": 5
@@ -31408,7 +31408,7 @@
       "type": "Feature", 
       "properties": {
         "source": "https://simplemaps.com", 
-        "id": "ETDD", 
+        "id": "ET-DD", 
         "name": "Dire Dawa"
       }, 
       "id": 6
@@ -33540,7 +33540,7 @@
       "type": "Feature", 
       "properties": {
         "source": "https://simplemaps.com", 
-        "id": "ETGA", 
+        "id": "ET-GA", 
         "name": "Gambela"
       }, 
       "id": 7
@@ -33860,7 +33860,7 @@
       "type": "Feature", 
       "properties": {
         "source": "https://simplemaps.com", 
-        "id": "ETHA", 
+        "id": "ET-HA", 
         "name": "Harari"
       }, 
       "id": 8
@@ -51798,7 +51798,7 @@
       "type": "Feature", 
       "properties": {
         "source": "https://simplemaps.com", 
-        "id": "ETOR", 
+        "id": "ET-OR", 
         "name": "Oromia"
       }, 
       "id": 9
@@ -55690,7 +55690,7 @@
       "type": "Feature", 
       "properties": {
         "source": "https://simplemaps.com", 
-        "id": "ETSI", 
+        "id": "ET-SI", 
         "name": "Sidama"
       }, 
       "id": 10
@@ -61622,7 +61622,7 @@
       "type": "Feature", 
       "properties": {
         "source": "https://simplemaps.com", 
-        "id": "ETSO", 
+        "id": "ET-SO", 
         "name": "Somali"
       }, 
       "id": 11
@@ -70938,7 +70938,7 @@
       "type": "Feature", 
       "properties": {
         "source": "https://simplemaps.com", 
-        "id": "ETTI", 
+        "id": "ET-TI", 
         "name": "Tigray"
       }, 
       "id": 12
